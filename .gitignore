@@ -1,0 +1,36 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.token
+credentials*
+secrets*
+
+# Logs, archives, and generated output
+*.log
+*.zip
+*.tar
+*.tar.gz
+dist/
+build/
+coverage/
+node_modules/
+
+# Private implementation must never be copied here
+src/
+app/
+prisma/
+deploy/
+infra/
+backups/
